@@ -1,6 +1,4 @@
-# DeviceHive Documentation Wiki
-
-Select a version:
+# DeviceHive Documentation Wiki (v.3.4.5)
 
 - [Version 1.0](v1.0-README)
 - [Version 2.0](v2.0-README)
