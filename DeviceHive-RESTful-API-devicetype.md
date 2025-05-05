@@ -1,9 +1,64 @@
-﻿# DeviceHive RESTful API devicetype
+﻿# DeviceType
 
-- [Count 3](DeviceHive-RESTful-API-devicetype-count-3)
-- [Delete 4](DeviceHive-RESTful-API-devicetype-delete-4)
-- [Get 7](DeviceHive-RESTful-API-devicetype-get-7)
-- [Insert 4](DeviceHive-RESTful-API-devicetype-insert-4)
-- [List 3](DeviceHive-RESTful-API-devicetype-list-3)
-- [Update 3](DeviceHive-RESTful-API-devicetype-update-3)
+Represents a type of the device.
 
+## Methods
+
+[block:parameters]
+{
+"data": {
+"h-0": "Method",
+"h-1": "Authorization",
+"h-2": "Uri",
+"h-3": "Description",
+"0-0": "[list](viceHive-RESTful-API-devicetype-d-list-3)",
+"0-1": "Access JSON Web Token (GetDeviceType)",
+"0-2": "GET /devicetype",
+"0-3": "Gets list of device types. \nThe result list is limited to device types the client has access to.",
+"1-0": "[count](viceHive-RESTful-API-devicetype-d-count-3)",
+"1-1": "Access JSON Web Token (GetDeviceType)",
+"1-2": "GET /devicetype/count",
+"1-3": "Gets count of device types the client has access to.",
+"2-0": "[get](viceHive-RESTful-API-devicetype-d-get-7)",
+"2-1": "Access JSON Web Token (GetDeviceType)",
+"2-2": "GET /devicetype/{id}",
+"2-3": "Gets information about device type and its devices.",
+"3-0": "[insert](viceHive-RESTful-API-devicetype-d-insert-4)",
+"3-1": "Access JSON Web Token (ManageDeviceType)",
+"3-2": "POST /devicetype",
+"3-3": "Creates new device type.",
+"4-0": "[update](viceHive-RESTful-API-devicetype-d-update-3)",
+"4-1": "Access JSON Web Token (ManageDeviceType)",
+"4-2": "PUT /devicetype/{id}",
+"4-3": "Updates an existing device type.",
+"5-0": "[delete](viceHive-RESTful-API-devicetype-d-delete-4)",
+"5-1": "Access JSON Web Token (ManageDeviceType)",
+"5-2": "DELETE /devicetype/{id}",
+"5-3": "Deletes an existing device type."
+},
+"cols": 4,
+"rows": 6,
+"align": [
+"left",
+"left",
+"left",
+"left"
+]
+}
+[/block]
+
+## Resource Representation
+
+```text
+{
+    "id": {integer},
+    "name": {string},
+    "description": {string}
+}
+```
+
+| Property Name | Type    | Description              |
+| :------------ | :------ | :----------------------- |
+| id            | integer | Device type identifier.  |
+| name          | string  | Device type name.        |
+| description   | string  | Device type description. |
