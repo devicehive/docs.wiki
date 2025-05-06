@@ -1,2 +1,0 @@
-﻿# DeviceHive RESTful API
-
